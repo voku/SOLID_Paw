@@ -43,8 +43,8 @@ import {
   Trophy,
   Award,
   BookOpen,
-  Github
 } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 interface InfoCardProps {
   title: string;
